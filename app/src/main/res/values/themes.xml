@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Use @style/ prefix to help AAPT resolve the parent theme from the Material library -->
+    <style name="Theme.Traveloop" parent="@style/Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

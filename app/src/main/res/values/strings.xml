@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Traveloop</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_my_trips">My Trips</string>
+    <string name="title_search">Search</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_budget">Budget</string>
+    <string name="title_checklist">Checklist</string>
+    <string name="title_share">Share Trip</string>
+    <string name="title_itinerary_builder">Itinerary Builder</string>
+    <string name="title_itinerary_view">Itinerary View</string>
+</resources>
